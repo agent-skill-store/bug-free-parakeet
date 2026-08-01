@@ -1,29 +1,30 @@
 > **Join our developer community!**
 > 💬 [Telegram](https://t.me/TokensFlowapi)
 > 🎮 [Discord](https://discord.gg/qEWRY6jyt)
-> 🌐 [Website](https://tokensflow.net)# TokensFlow
+> 🌐 [Website](https://tokensflow.net)
 
-统一 API 网关，一个接口调用 DeepSeek、Qwen、GLM 等国内主流大模型。
+# TokensFlow
 
-## 特性
+**Unified AI API Gateway for indie developers. One API Key to access GPT-5, Claude 3.5, DeepSeek, Qwen, and more.**
 
-- 统一接口：一个 API Key 调用所有模型
-- 兼容 OpenAI：可直接替换现有代码
-- 按量付费：通过 PayPal 充值，即付即用
-- 自动交付：付款后自动生成 API Key
+## Features
 
-## 快速开始
+- **Unified Interface**: One API Key for all major models.
+- **OpenAI Compatible**: Directly replace your existing OpenAI codebase without any changes.
+- **Pay-as-you-go**: Pay via PayPal, top up, and use instantly.
+- **Instant Delivery**: API Key sent to your email automatically upon successful payment.
 
-1. 访问 https://tokensflow.net 完成支付
-2. 邮箱收到 API Key
-3. 直接调用
+## Quick Start (Get running in 2 minutes)
+
+1. Visit [https://tokensflow.net](https://tokensflow.net) to complete payment.
+2. Check your email for the API Key.
+3. Start making requests using the endpoint below.
 
 ```bash
 curl https://tokensflow.net/v1/chat/completions \
   -H "Content-Type: application/json" \
-  -H "Authorization: Bearer 你的API Key" \
+  -H "Authorization: Bearer YOUR_API_KEY" \
   -d '{
     "model": "deepseek-ai/DeepSeek-V4-Flash",
-    "messages": [{"role": "user", "content": "你好"}]
+    "messages": [{"role": "user", "content": "Hello!"}]
   }'
-
